@@ -5,11 +5,10 @@
 ---
 
 ## 🚀 About Me
-- 🌱 Currently learning **AI, Machine Learning & Cloud Technologies**
-- 💻 Working on **Full Stack Web Development Projects**
-- 🤝 Looking for **internship opportunities**
-- 📚 Passionate about problem solving, innovation and real-world applications
-- ⚡ Fun fact: I enjoy debugging code as much as solving puzzles
+- 🌱 Learning **Artificial Intelligence, Machine Learning & Cloud**
+- 💻 Building Full Stack Web Applications
+- 🤝 Looking for Internship Opportunities
+- ⚡ Passionate about problem solving and real-world projects
 
 ---
 
@@ -20,24 +19,42 @@
 ---
 
 ## 💻 Tech Stack
+
+### 👩‍💻 Programming
 ![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=java)
-![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
-![React](https://img.shields.io/badge/React-black?style=for-the-badge&logo=react)
-![NodeJS](https://img.shields.io/badge/NodeJS-green?style=for-the-badge&logo=node.js)
-![MongoDB](https://img.shields.io/badge/MongoDB-darkgreen?style=for-the-badge&logo=mongodb)
+![C](https://img.shields.io/badge/C-blue?style=for-the-badge&logo=c)
+![DSA](https://img.shields.io/badge/DSA-black?style=for-the-badge)
+
+### 🗄 Database
+![SQL](https://img.shields.io/badge/SQL-blue?style=for-the-badge&logo=mysql)
+![MongoDB](https://img.shields.io/badge/MongoDB-green?style=for-the-badge&logo=mongodb)
+
+### 🌐 Web Development
 ![HTML5](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5)
 ![CSS3](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3)
+![React](https://img.shields.io/badge/ReactJS-black?style=for-the-badge&logo=react)
+
+### 🛠 Tools
+![PowerBI](https://img.shields.io/badge/PowerBI-yellow?style=for-the-badge&logo=powerbi)
+![Visual Studio](https://img.shields.io/badge/VisualStudio-purple?style=for-the-badge&logo=visualstudio)
+![Eclipse](https://img.shields.io/badge/Eclipse-blue?style=for-the-badge&logo=eclipseide)
+![Git](https://img.shields.io/badge/Git-orange?style=for-the-badge&logo=git)
+
+### 🤖 AI & Core Subjects
+- Machine Learning
+- Artificial Intelligence
+- Operating Systems
+- Computer Networks
 
 ---
 
 ## 📊 GitHub Stats
-![Ruthvika's GitHub stats](https://github-readme-stats.vercel.app/api?username=ruthvika067&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ruthvika067&show_icons=true&theme=tokyonight&cache_seconds=1800)
 
 ---
 
 ## 🔥 Most Used Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ruthvika067&layout=compact&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ruthvika067&layout=compact&theme=tokyonight&cache_seconds=1800)
 
 ---
 
