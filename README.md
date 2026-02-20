@@ -1,18 +1,17 @@
-
 <h1 align="center">Hi 👋, I'm Ruthvika Malgari</h1>
 <h3 align="center">BTech CSE Student | AI & ML Enthusiast | Full Stack Developer</h3>
 
 ---
 
 ## 🚀 About Me
-- 🌱 Learning **Artificial Intelligence, Machine Learning & Cloud**
+- 🌱 Currently learning **Artificial Intelligence, Machine Learning & Cloud**
 - 💻 Building Full Stack Web Applications
 - 🤝 Looking for Internship Opportunities
-- ⚡ Passionate about problem solving and real-world projects
+- ⚡ Passionate about Problem Solving & Real-World Projects
 
 ---
 
-## 🌐 Socials
+## 🌐 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ruthvika-malgari-79b12832a)
 [![Email](https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail)](mailto:ruthvikamalgari@gmail.com)
 
@@ -23,7 +22,7 @@
 ### 👩‍💻 Programming
 ![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=java)
 ![C](https://img.shields.io/badge/C-blue?style=for-the-badge&logo=c)
-![DSA](https://img.shields.io/badge/DSA-black?style=for-the-badge)
+![DSA](https://img.shields.io/badge/Data%20Structures%20&%20Algorithms-black?style=for-the-badge)
 
 ### 🗄 Database
 ![SQL](https://img.shields.io/badge/SQL-blue?style=for-the-badge&logo=mysql)
@@ -49,12 +48,12 @@
 ---
 
 ## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ruthvika067&show_icons=true&theme=tokyonight&cache_seconds=1800)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ruthvika067&show_icons=true&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🔥 Most Used Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ruthvika067&layout=compact&theme=tokyonight&cache_seconds=1800)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ruthvika067&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
