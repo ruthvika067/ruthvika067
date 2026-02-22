@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ruthvika Malgari</h1>
-<h3 align="center">BTech CSE Student | AI & ML Enthusiast | Full Stack Developer</h3>
+<h3 align="center">BTech CSE Student | AI & ML Enthusiast | Software Developer</h3>
 
 ---
 
