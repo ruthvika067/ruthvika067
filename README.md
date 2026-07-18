@@ -5,6 +5,8 @@
   <a href="https://www.linkedin.com/in/ruthvika-malgari-79b12832a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:ruthvikamalgari@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20Out-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
   <a href="https://www.codechef.com/users/ruthvika266"><img src="https://img.shields.io/badge/CodeChef-ruthvika266-5B4638?style=flat-square&logo=codechef&logoColor=white"/></a>
+  <a href="https://sas.klh.edu.in/malgariruthvika"><img src="https://img.shields.io/badge/Portfolio-View-6C63FF?style=flat-square&logo=googlechrome&logoColor=white"/></a>
+
 </p>
 
 ---
