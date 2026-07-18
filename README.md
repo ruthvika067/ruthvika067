@@ -14,7 +14,7 @@
 ### 👩‍💻 About Me
 
 - 🎓 B.Tech CSE undergrad at KL University, Hyderabad — **9.61 CGPA**
-- 💼 Ex-Cultural Secretary of my university — led teams, ran events, learned to ship under deadlines (turns out that translates well to code too)
+- 🎤 Cultural Secretary during my schooling — led teams, ran events, learned to ship under deadlines (turns out that translates well to code too)
 - 🏃 Former state-level Handball Player — competition and discipline aren't new to me
 - 🌱 Sharpening my core CS fundamentals — **Java, SQL, OOPs, DBMS, OS, Computer Networks**
 - 🔍 Actively looking for SDE / software engineering roles and internships
