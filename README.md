@@ -21,35 +21,22 @@
 - ⚡ I like building things end-to-end: from database schema to working UI to deployment
 
 ---
-
 ### 🛠️ Featured Projects
 
 #### 📚 [Intelligent Book Summarization Platform](https://github.com/ruthvika067/book-summarizer)
-A platform that ingests full-length books and generates concise, structured summaries, turning hours of reading into minutes of review.
-- Focused on clean backend architecture and reliable, usable output over flashy UI
-- Designed to handle long-form text processing efficiently
+A platform that ingests full-length books and generates concise, structured summaries, turning hours of reading into minutes of review. Focused on clean backend architecture and reliable, usable output.
 
 #### 🌍 [AI Language Translator](https://language-translator-1-chqx.onrender.com) — *Live Demo*
-A deployed translation web app that converts text across languages in real time.
-- Actually **live and running in production** — not just sitting in a repo
-- Built and shipped end-to-end, from model integration to deployment
+A deployed translation web app that converts text across languages in real time. Actually live and running in production — not just sitting in a repo.
 
 #### 🎟️ [Event Booking System](https://github.com/ruthvika067/event_booking_system)
-A desktop application for managing event bookings, built to demonstrate strong OOP fundamentals over framework shortcuts.
-- Applies core **Gang of Four design patterns** for a maintainable, extensible architecture
-- Built entirely in Java with a Swing-based GUI — no shortcuts, just solid fundamentals
+A desktop application for managing event bookings, built entirely in Java with a Swing-based GUI. Applies core Gang of Four design patterns for a maintainable, extensible architecture.
 
 #### 📖 [LearnSpace AI](https://github.com/ruthvika067/learn) — *Personalized Education Assistant*
-An AI-powered learning platform where students upload study materials and get AI-generated answers, summaries, quizzes, and personalized recommendations based on their own content.
-- **Stack:** Next.js, React, TypeScript, Tailwind CSS, Groq/Gemini API
-- **Features:** AI chat over uploaded content, intelligent summarization, auto-generated quizzes, learning dashboard
-- Deployed on Vercel with a fully responsive UI across devices
+An AI-powered learning platform where students upload study materials and get AI-generated answers, summaries, and quizzes. Deployed on Vercel with a fully responsive UI across devices.
 
 #### 💰 [Customer Lifetime Value (CLV) Prediction](https://github.com/ruthvika067/Customer_Lifetime)
-A machine learning project estimating the future value a customer will generate, using an ensemble Voting Regressor trained on Recency, Frequency, and Monetary (RFM) features.
-- **Models:** Decision Tree, Random Forest, Gradient Boosting, combined via a Voting Regressor
-- **Stack:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Google Colab
-- Evaluated using MAE/RMSE, with Actual vs Predicted CLV visualization
+A machine learning project estimating the future value a customer will generate, using an ensemble Voting Regressor trained on RFM features. Evaluated using MAE/RMSE with Actual vs Predicted visualization.
 
 ---
 
