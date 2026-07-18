@@ -34,7 +34,7 @@ A deployed translation web app that converts text across languages in real time.
 - Actually **live and running in production** — not just sitting in a repo
 - Built and shipped end-to-end, from model integration to deployment
 
-#### 🎟️ Event Booking System *(Java/Swing)*
+#### 🎟️ [Event Booking System](https://github.com/ruthvika067/event_booking_system)
 A desktop application for managing event bookings, built to demonstrate strong OOP fundamentals over framework shortcuts.
 - Applies core **Gang of Four design patterns** for a maintainable, extensible architecture
 - Built entirely in Java with a Swing-based GUI — no shortcuts, just solid fundamentals
