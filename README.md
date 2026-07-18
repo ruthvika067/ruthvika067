@@ -76,6 +76,7 @@ A machine learning project estimating the future value a customer will generate,
 - AWS Certified Cloud Practitioner
 - GitHub Foundations
 - MongoDB Associate Developer
+- Certified Advanced RPA Professional 
 
 ---
 
